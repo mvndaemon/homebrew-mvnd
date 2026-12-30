@@ -14,8 +14,8 @@ class Mvnd < Formula
     end
   end
   on_linux do
-    url "https://downloads.apache.org/maven/mvnd/2.0.0-rc-3/maven-mvnd-2.0.0-rc-3-linux-amd64.zip"
-    sha256 "f770cf7122b54950a3173b0870f3c9f0706ad8899e2cfd5fce40774a421e9cd5"
+    url "https://downloads.apache.org/maven/mvnd/1.1.0/maven-mvnd-1.1.0-linux-amd64.zip"
+    sha256 "b0f3bc80db8f0f893459919802a3e5910540ee6dba7a7150c4b7ac751c5b1cdb"
   end
 
   livecheck do
