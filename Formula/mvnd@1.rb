@@ -2,20 +2,20 @@ class MvndAT1 < Formula
   desc "Apache Maven Daemon"
   homepage "https://github.com/apache/maven-mvnd"
   license "Apache-2.0"
-  version "1.0.6"
+  version "1.1.0"
   on_macos do
     on_intel do
-      url "https://downloads.apache.org/maven/mvnd/1.0.6/maven-mvnd-1.0.6-darwin-amd64.zip"
-      sha256 "768fe975bf5dc306586b55887082859b56384e8c88372b63d52d9a9b7bd3bc87"
+      url "https://downloads.apache.org/maven/mvnd/1.1.0/maven-mvnd-1.1.0-darwin-amd64.zip"
+      sha256 "a03a5e4485ebcb6ce50a01a3de5d25bf2df0617bdedb8b5f625d1839753e0649"
     end
     on_arm do
-      url "https://downloads.apache.org/maven/mvnd/1.0.6/maven-mvnd-1.0.6-darwin-aarch64.zip"
-      sha256 "33bb11304b048d5d4e33db501d36215cdf8fa1e77192eda7c000feb2d62d219e"
+      url "https://downloads.apache.org/maven/mvnd/1.1.0/maven-mvnd-1.1.0-darwin-aarch64.zip"
+      sha256 "ca84e74456dc23e1aff011f56db544db0ad74f99c9b92b9628aabdb445156af6"
     end
   end
   on_linux do
-    url "https://downloads.apache.org/maven/mvnd/1.0.6/maven-mvnd-1.0.6-linux-amd64.zip"
-    sha256 "1a1c2ad0de53669c6d2bf64e2b6bcc7cb96f592c543230f00b4209002b19083c"
+    url "https://downloads.apache.org/maven/mvnd/1.1.0/maven-mvnd-1.1.0-linux-amd64.zip"
+    sha256 "b0f3bc80db8f0f893459919802a3e5910540ee6dba7a7150c4b7ac751c5b1cdb"
   end
 
   livecheck do
